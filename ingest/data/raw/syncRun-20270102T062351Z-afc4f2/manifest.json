@@ -1,0 +1,15 @@
+{
+  "runId": "syncRun-20270102T062351Z-afc4f2",
+  "mode": "incremental",
+  "where": "complaint_type='Street Condition' AND descriptor='Pothole' AND borough='QUEENS' AND community_board='13 QUEENS' AND :updated_at >= '2027-01-01T02:32:19.273Z'",
+  "dataset": "erm2-nwe9",
+  "pages": [
+    {
+      "_key": "p1",
+      "file": "syncRun-20270102T062351Z-afc4f2/page-0001.json",
+      "sha256": "a042a654fd23ed370f8029a1bb7239e8e564e43ed441b0d9ba26c29976dced3e",
+      "rows": 27,
+      "retrievedAt": "2027-01-02T06:23:54.312Z"
+    }
+  ]
+}
